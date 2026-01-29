@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Express Panel by Dokaweb",
+  "version": "0.1.0",
+  "description": "Экспресс-панель с гибридной генерацией превью",
+
+  "permissions": [
+    "storage"
+  ],
+
+  "chrome_url_overrides": {
+    "newtab": "newtab/newtab.html"
+  }
+}
