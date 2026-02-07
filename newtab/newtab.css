@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  background: #0e1116;
+  font-family: system-ui, sans-serif;
+  color: #eaeaf0;
+}
+
+#add-tile-form {
+  display: flex;
+  gap: 8px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #1f2630;
+}
+
+#add-tile-form input {
+  background: #1a1f27;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  color: #fff;
+}
+
+#add-tile-form button {
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  color: #fff;
+  cursor: pointer;
+}
+
+#tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 180px);
+  gap: 16px;
+  padding: 24px;
+}
+
+.tile {
+  width: 180px;
+  height: 110px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1a1f27;
+  cursor: grab;
+}
+
+.tile.dragging {
+  opacity: 0.5;
+}
+
+.tile.drag-over {
+  outline: 2px dashed #3b82f6;
+}
+
+.tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

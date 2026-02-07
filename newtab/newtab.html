@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Express Panel</title>
+  <link rel="stylesheet" href="newtab.css" />
+</head>
+<body>
+
+  <form id="add-tile-form">
+    <input id="tile-title" type="text" placeholder="Название" required />
+    <input id="tile-url" type="url" placeholder="https://site.com" required />
+    <button type="submit">Добавить</button>
+  </form>
+
+  <div id="tiles"></div>
+
+  <script src="../src/storage.js"></script>
+  <script src="../src/preview/previewCanvas.js"></script>
+  <script src="newtab.js"></script>
+</body>
+</html>

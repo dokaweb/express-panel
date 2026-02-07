@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Express Panel",
+  "version": "0.1.0",
+  "description": "Экспресс-панель с гибридным превью и офлайн-кэшем",
+
+  "permissions": [
+    "storage"
+  ],
+
+  "chrome_url_overrides": {
+    "newtab": "newtab/newtab.html"
+  }
+}
